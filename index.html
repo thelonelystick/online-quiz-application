@@ -1,67 +1,98 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Quiz Application</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhawishya Sooryavanshi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="container">
-        <header>
-            <h1>QuizMaster</h1>
-            <p>Test your knowledge!</p>
-        </header>
-
-        <!-- Welcome Screen -->
-        <section id="start-screen" class="screen">
-            <h2>Welcome to the Quiz</h2>
-            <p>Answer 10 multiple-choice questions and check your score.</p>
-            <button id="start-btn">Start Quiz</button>
-        </section>
-
-        <!-- Quiz Screen -->
-        <section id="quiz-screen" class="screen hidden">
-            <div class="quiz-info">
-                <span id="question-number">Question 1 of 10</span>
-                <span id="score-display">Score: 0</span>
-            </div>
-
-            <div class="progress-bar">
-                <div id="progress" class="progress"></div>
-            </div>
-
-            <h2 id="question">Question appears here</h2>
-
-            <div id="options" class="options"></div>
-
-            <p id="feedback" aria-live="polite"></p>
-
-            <div class="navigation">
-                <button id="prev-btn" class="secondary-btn">
-                    Previous
-                </button>
-                <button id="next-btn">
-                    Next
-                </button>
-            </div>
-        </section>
-
-        <!-- Result Screen -->
-        <section id="result-screen" class="screen hidden">
-            <h2>Quiz Completed!</h2>
-            <p id="final-score"></p>
-            <p id="result-message"></p>
-            <button id="restart-btn">Try Again</button>
-        </section>
-
-        <footer>
-            <p>Created using HTML, CSS and JavaScript</p>
-        </footer>
+  <header class="topbar" id="top">
+    <div class="brand">
+      <strong>Bhawishya Sooryavanshi</strong>
+      <span>Cybersecurity Student · Developer · Creator</span>
     </div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Project details</a>
+      <a href="#skills">Skills</a>
+      <a href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
 
-    <script src="script.js"></script>
+  <main>
+    <section class="about section" id="about">
+      <div class="avatar-wrap">
+        <img class="avatar" src="assets/profile.svg" alt="Illustrated developer profile avatar">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">HELLO, WORLD!</p>
+        <h1>Hi, I'm <span>Bhawishya</span> 👋</h1>
+        <p>I’m a first-year cybersecurity student interested in web development, ethical hacking, IoT, and building useful technology. I enjoy turning ideas into practical projects, exploring how systems work, and learning by creating.</p>
+        <p class="about-tags"><span>Cybersecurity</span><span>Web Development</span><span>IoT Projects</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon html-icon">5</div><h3>HTML</h3><p>Web structure</p></article>
+        <article class="skill-card"><div class="skill-icon css-icon">✦</div><h3>CSS</h3><p>Styling & layouts</p></article>
+        <article class="skill-card"><div class="skill-icon js-icon">JS</div><h3>JavaScript</h3><p>Interactive websites</p></article>
+        <article class="skill-card"><div class="skill-icon py-icon">Py</div><h3>Python</h3><p>Programming basics</p></article>
+        <article class="skill-card"><div class="skill-icon cyber-icon">⌘</div><h3>Cybersecurity</h3><p>Security fundamentals</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-number">01</div>
+          <div><h3>Smart Flood Control System</h3><p>Designed an IoT concept using an ESP32, water-level sensing, a rain sensor, temperature and humidity readings, a servo-operated barrier, and an alert buzzer.</p><div class="chips"><span>ESP32</span><span>IoT</span><span>Sensors</span></div></div>
+        </article>
+        <article class="project">
+          <div class="project-number">02</div>
+          <div><h3>FUZION Coaching Institute</h3><p>A coaching-management web application concept focused on student, teacher, and parent workflows, course information, and a clean, practical interface.</p><div class="chips"><span>React</span><span>TypeScript</span><span>Firebase</span></div></div>
+        </article>
+        <article class="project">
+          <div class="project-number">03</div>
+          <div><h3>CalcBuddy</h3><p>A student-focused learning portal concept for organizing notes, programming examples, formulas, and useful calculator tools in one place.</p><div class="chips"><span>JavaScript</span><span>Education</span><span>UI Design</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="recommendations">
+      <div class="section-heading">
+        <p class="eyebrow">KIND WORDS</p>
+        <h2>Recommendations</h2>
+        <p class="section-intro">Sample portfolio recommendations—replace these with genuine feedback when available.</p>
+      </div>
+      <div class="recommendation-grid" id="recommendation-list">
+        <blockquote class="recommendation"><span class="quote-mark">“</span><p>Bhawishya approaches new technical concepts with curiosity and a willingness to learn. He enjoys exploring ideas and finding practical ways to apply them.</p></blockquote>
+        <blockquote class="recommendation"><span class="quote-mark">“</span><p>His interest in cybersecurity and development encourages him to ask questions, experiment, and keep improving his understanding of technology.</p></blockquote>
+        <blockquote class="recommendation"><span class="quote-mark">“</span><p>Bhawishya brings creative thinking to project ideas and is motivated to turn what he learns into useful tools and working prototypes.</p></blockquote>
+      </div>
+
+      <form class="recommendation-form" id="recommendation-form">
+        <h3>Leave a Recommendation</h3>
+        <label for="recommender-name">Name <span>(optional)</span></label>
+        <input id="recommender-name" name="name" type="text" placeholder="Your name">
+        <label for="recommendation-message">Message</label>
+        <textarea id="recommendation-message" name="message" rows="4" placeholder="Write a recommendation..." required></textarea>
+        <button type="submit">Submit Recommendation</button>
+      </form>
+    </section>
+  </main>
+
+  <a class="home-icon" href="#top" aria-label="Back to top" title="Back to top">⌂</a>
+  <footer><p>© <span id="year"></span> Bhawishya Sooryavanshi · Built with HTML, CSS & JavaScript</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
